@@ -3,7 +3,7 @@
 TypeScript (ESM, strict) + Vitest. Use **pnpm** only; do not add runtime dependencies.
 
 ## Verify (all must pass before finishing)
-`pnpm typecheck; pnpm lint; pnpm test`
+Run `pnpm typecheck`, `pnpm lint`, then `pnpm test`; each must exit 0. Stop at the first failure: chain with `&&` in POSIX shells, or check `$LASTEXITCODE` after each step in Windows PowerShell 5.1 (for example `pnpm typecheck; if ($LASTEXITCODE -eq 0) { pnpm lint }; if ($LASTEXITCODE -eq 0) { pnpm test }`).
 
 ## Code rules
 - Keep `tsconfig` strictness (`strict`, `noUncheckedIndexedAccess`, `exactOptionalPropertyTypes`). No `any`, no `@ts-ignore`, no unchecked non-null `!`.
